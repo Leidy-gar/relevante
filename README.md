@@ -43,7 +43,4 @@ El proyecto combina varias técnicas vistas durante el curso Building AI:
 * *Integración con talleres locales:* Permitir que almacenes físicos pequeños suban su inventario mediante una foto o lista sencilla.
 * *Alertas de precio:* Notificar al usuario cuando un repuesto costoso baje de precio o vuelva a estar disponible.
 * *Estimación de envío:* Calcular el costo total incluyendo el transporte hasta la ciudad del comprador.
-Usa el código con precaución.
-2. Haz clic en el botón verde Commit changes... (arriba a la derecha) y confirma para guardar.
-3. Regresa a la página del curso, verifica que en la casilla esté pegado únicamente https://github.com y haz clic en Enviar.
-¿Te permitió enviar el proyecto después de quitar esos espacios al inicio de las líneas?
+
