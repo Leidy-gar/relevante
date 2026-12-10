@@ -1,6 +1,6 @@
-# MotoFind AI: Buscador inteligente de repuestos para motocicletas
-
 ## Resumen
+
+# MotoFind AI: Buscador inteligente de repuestos para motocicletas
 
 Un asistente basado en inteligencia artificial que rastrea, compara y recomienda repuestos de moto a partir de múltiples páginas de venta masiva (marketplaces) y tiendas de almacenes en línea.
 
