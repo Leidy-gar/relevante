@@ -4,6 +4,10 @@
 
 Un asistente basado en inteligencia artificial que rastrea, compara y recomienda repuestos de moto a partir de múltiples páginas de venta masiva (marketplaces) y tiendas de almacenes en línea.
 
+## Sumamary
+
+An AI-based assistant that tracks, compares, and recommends motorcycle spare parts from multiple online marketplaces and stores.
+
 ## ¿Qué problema resuelve?
 
 Encontrar el repuesto exacto para una motocicleta en internet suele ser lento y frustrante. Los usuarios y mecánicos deben revisar decenas de sitios web y plataformas de venta masiva donde:
